@@ -3052,8 +3052,8 @@ const warriors = {
 			'Base': 57,
 			'Element': "-",
 			'Stats': [],
-			'Stage': "Battle of Niu Zhu (Zhou Tai's Legend stage)",
-			'Requirement': "Defeat Taishi Ci."
+			'Stage': "Yellow Turban Rebellion",
+			'Requirement': "Defeat all officers, not including sub officers and Zhang Jiao."
 		}, {
 			'Game': "DW4",
 			'Name': "Fengshen Sword",
@@ -3122,8 +3122,8 @@ const warriors = {
 			'Base': 52,
 			'Element': "-",
 			'Stats': [],
-			'Stage': "Encounter at Yi Province (Zhen Ji's Legend stage)",
-			'Requirement': "Defeat all officers and sub officers on either Yuan Xi or Cao Pi's forces and seal all of their gates too."
+			'Stage': "Yellow Turban Menace",
+			'Requirement': "Defeat both of the enemy ambushes (He Yi and Yan Zheng)."
 		}, {
 			'Game': "DW4",
 			'Name': "Fengshen Rapier",
