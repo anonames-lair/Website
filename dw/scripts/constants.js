@@ -3067,7 +3067,7 @@ const warriors = {
 				"Elixir: 15"
 			],
 			'Stage': "Battle of Niu Zhu (Zhou Tai's Legend Stage)",
-			'Requirement': "Rescue Sun Quan in under 1 minute and 30 seconds, and his four sub-officers (no time limit). Defeat Taishi Ci. Seal all gates. Defeat 500 enemies."
+			'Requirement': "Rescue Sun Quan in under 1 minute and 30 seconds, and his four sub-officers (no time limit). Defeat Taishi Ci. Seal all the gates. Defeat 500 enemies."
 		}, {
 			'Game': "DW5",
 			'Name': "Fu Xi's Sword",
