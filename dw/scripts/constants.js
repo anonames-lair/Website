@@ -3053,7 +3053,7 @@ const warriors = {
 			'Element': "-",
 			'Stats': [],
 			'Stage': "Yellow Turban Rebellion",
-			'Requirement': "Defeat all officers, not including sub officers and Zhang Jiao."
+			'Requirement': "Defeat all officers, not including sub-officers and Zhang Jiao."
 		}, {
 			'Game': "DW4",
 			'Name': "Fengshen Sword",
@@ -3067,7 +3067,7 @@ const warriors = {
 				"Elixir: 15"
 			],
 			'Stage': "Battle of Niu Zhu (Zhou Tai's Legend Stage)",
-			'Requirement': "Rescue Sun Quan and all 4 of his sub officers, defeat Taishi Ci, seal all gate captains and defeat 500 enemies."
+			'Requirement': "Rescue Sun Quan in under 1 minute and 30 seconds, and his four sub-officers (no time limit). Defeat Taishi Ci. Seal all gates. Defeat 500 enemies."
 		}, {
 			'Game': "DW5",
 			'Name': "Fu Xi's Sword",
@@ -3137,7 +3137,7 @@ const warriors = {
 				"Seven Star Sash: 18"
 			],
 			'Stage': "Encounter at Yi Province (Zhen Ji's Legend stage)",
-			'Requirement': "Defeat all officers and sub officers on either Yuan Xi or Cao Pi's forces, defeat 150 enemies and seal all enemy gates."
+			'Requirement': "Defeat all officers and sub-officers on either Yuan Xi or Cao Pi's forces, defeat 150 enemies and seal all enemy gates."
 		}, {
 			'Game': "DW5",
 			'Name': "Nu Wa's Rapier",
