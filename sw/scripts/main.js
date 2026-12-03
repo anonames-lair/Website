@@ -188,6 +188,29 @@ function check (e) {
 	saveToLocalStorage();
 }
 
+function checkAll (gameName) {
+    if (progressJson[gameName] === undefined) {
+        console.warn("Invalid game name:", gameName);
+        return;
+    }
+	
+	var allChecked = true;
+    for (var i = 0; i < progressJson[gameName].length; i++) {
+        for (var j = 0; j < progressJson[gameName][i].length; j++) {
+            if (!progressJson[gameName][i][j]) allChecked = false;
+        }
+    }
+	const newState = !allChecked;
+	for (var i = 0; i < progressJson[gameName].length; i++) {
+        for (var j = 0; j < progressJson[gameName][i].length; j++) {
+            progressJson[gameName][i][j] = newState;
+        }
+    }
+	
+	saveToLocalStorage();
+	render();
+}
+
 function render () {
 	popup.style.display = 'none';
 	
@@ -234,7 +257,7 @@ function render () {
 	else {
 		for (let gameName in headers) {
 			if (game.value == 'All' || game.value == gameName) {
-				str += `<table><tr><th>` + gameName + `</th>`;
+				str += `<table><tr><th onclick="checkAll('` + gameName + `')">` + gameName + `</th>`;
 				for (let j = 0; j < headers[gameName].length; j++) {
 					str += `<td>` + headers[gameName][j] + `</td>`;
 				}
